@@ -1,0 +1,1 @@
+This repository provides very simple one-way synchronisation of two directories. It was originally built to allow a web project's static content to be synchronised into the web root whenever there was a change, and to expose certain directories on the system publicly via symbolic links (for instance, user upload directories).
