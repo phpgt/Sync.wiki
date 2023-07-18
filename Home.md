@@ -15,9 +15,5 @@ The tool can be used within PHP or from the command line.
 
 To get started, learn how to use [[the DirectorySync class]].
 
-```bash
-./vendor/bin/sync
-```
-
 [rsync]: https://en.wikipedia.org/wiki/Rsync
 [phpgt-build]: https://www.php.gt/build
