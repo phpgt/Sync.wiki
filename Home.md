@@ -13,7 +13,7 @@ The tool can be used within PHP or from the command line.
 
 ***
 
-To get started, learn how to use [[the DirectorySync class]].
+To get started, learn how to use [[the AbstractSync classes]].
 
 [rsync]: https://en.wikipedia.org/wiki/Rsync
 [phpgt-build]: https://www.php.gt/build
