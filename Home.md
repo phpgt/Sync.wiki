@@ -13,7 +13,7 @@ The tool can be used within PHP or from the command line.
 
 ***
 
-Learn how to use [[the `DirectorySync` class]].
+Learn how to use [[the DirectorySync class]].
 
 ```bash
 ./vendor/bin/sync
