@@ -1,3 +1,5 @@
-- [[Home]]
-- [[The AbstractSync classes]]
-- [[Command line usage]]
++ [[Home]]
++ [[Getting started]]
++ [[Directory sync]]
++ [[Symbolic links]]
++ [[Command line]]
